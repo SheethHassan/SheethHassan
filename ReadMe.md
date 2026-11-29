@@ -7,7 +7,6 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=sheethhassan&theme=github-dark&mode=dark" alt="sheethhassan's GitHub Stats" width="49%" />
   <img src="https://streak-stats.demolab.com/?user=sheethhassan&theme=nightowl&hide_border=true&cache_seconds=86400" alt="sheethhassan's GitHub Streak" width="49%" />
 </p>
 
